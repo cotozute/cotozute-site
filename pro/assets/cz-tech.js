@@ -28,7 +28,7 @@ if(!hero || !cvB || !cvF || !window.requestAnimationFrame) return;
 var ctxB = cvB.getContext('2d');
 var ctxF = cvF.getContext('2d');
 
-var GOLD =[174,135, 66], GOLD2=[201,168,104], INK=[ 46, 62, 96], INK2=[ 96,116,152];
+var GOLD =[134,109,179], GOLD2=[226,146,192], INK=[ 61, 51, 96], INK2=[124,110,168];  /* ロゴの紫→ピンク（変数名は旧名のまま） */
 function rgba(c,a){ a = (a>=0)? (a>1?1:a) : 0; return 'rgba('+c[0]+','+c[1]+','+c[2]+','+a.toFixed(3)+')'; }
 
 var CORES = navigator.hardwareConcurrency || 4;
